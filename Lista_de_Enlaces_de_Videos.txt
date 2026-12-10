@@ -3226,4 +3226,22 @@ info:        "Composición en espanol neutro. Mateo 7:16: Por sus frutos los con
               templo interior inmortal."  
               
 -------------------------------------------------------------------------------------------
+197- Mentira_Ilusión_y_Abismo 
+-----------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/mentira_ilusion_abismo/portada.jpg"
+url-video:   "https://drive.google.com/file/d/1V58JU5UyWtIA_6lwP3Ng4QhXc_kj1DE5/view"
+url-cancion: "https://drive.google.com/file/d/1EtfmbV1fJGRBARgeg4bA2vTamt04egsK/view"
+web-video:   "https://lucksys.github.io/canciones/mentira_ilusion_abismo/index?t=p&v=1"
+web-cancion: "https://lucksys.github.io/canciones/mentira_ilusion_abismo/index?t=a&v=1"
+info:        "Composición en espanol neutro. La mentira se convierte en refugio, anestesia 
+              del alma y prisión de la propia identidad.
+              Atravesar el abismo exige romper las máscaras y confrontar las sombras que 
+              habitan nuestro interior.
+              En el fuego de la transmutación, el plomo de la ilusión se disuelve para 
+              revelar el oro de la conciencia.
+              Más allá del velo, la verdad despierta al Ser y abre el camino hacia una 
+              nueva existencia."  
+              
+-------------------------------------------------------------------------------------------
         
