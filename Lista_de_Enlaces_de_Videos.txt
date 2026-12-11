@@ -3244,4 +3244,16 @@ info:        "Composición en espanol neutro. La mentira se convierte en refugio
               nueva existencia."  
               
 -------------------------------------------------------------------------------------------
+197- Adagio (Ingles - Lara Fabian) 
+----------------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/adagio/portada.jpg"
+url-video:   "https://drive.google.com/file/d/1Y_YxXd_0ck6IsHUB6z4TIMV6cuWclqZs/view"
+url-cancion: "https://drive.google.com/file/d/1ZHuk6biN9sJme5g1rrjT7xm28FR3pxhi/view"
+web-video:   "https://lucksys.github.io/canciones/adagio/index?t=p&v=1"
+web-cancion: "https://lucksys.github.io/canciones/adagio/index?t=a&v=1"
+info:        "Composición en Ingles. Adagio de Lara Fabian."  
+              
+-------------------------------------------------------------------------------------------
+    
         
