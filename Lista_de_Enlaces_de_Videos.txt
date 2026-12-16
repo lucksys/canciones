@@ -3255,4 +3255,26 @@ web-cancion: "https://lucksys.github.io/canciones/adagio/index?t=a&v=1"
 info:        "Composición en Ingles. Adagio de Lara Fabian."  
               
 -------------------------------------------------------------------------------------------
+198- Numerus,_Mensura_et_Pondus (Latín, Numero medida Y Peso) 
+-------------------------------------------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/numerus_mensura_et_ pondus/portada.jpg"
+url-video:   "https://drive.google.com/file/d/1cGoR-XJPbf77-gNjyjk6P4-V4nWMjygy/view"
+url-cancion: "https://drive.google.com/file/d/1lw9E-MCHyX2jGiVXTfXPadsqs5r0uoGW/view"
+web-video:   "https://lucksys.github.io/canciones/numerus_mensura_et_ pondus/index?t=p&v=1"
+web-cancion: "https://lucksys.github.io/canciones/numerus_mensura_et_ pondus/index?t=a&v=1"
+info:        "Composición en Español neutro.La composición presenta el número, la medida y 
+              el peso como principios que estructuran el equilibrio interior del ser humano, 
+              representando la arquitectura profunda de la psique y no una composición material. 
+              Advierte cómo el miedo, los prejuicios, las emociones y la repetición del engaño 
+              distorsionan la percepción, alteran el juicio y permiten que los impulsos y los 
+              vicios gobiernen nuestras decisiones. Propone detener esos impulsos, reconocer y 
+              retirar las propias sombras, cuestionar las ilusiones y recuperar la medida justa 
+              mediante una rigurosa introspección. Finalmente, plantea el despertar de la virtud 
+              como un retorno al centro interior, donde el número restablece el orden, la medida 
+              contiene los excesos y el peso recupera su verdadero sentido, haciendo renacer la 
+              razón."  
+              
+-------------------------------------------------------------------------------------------
+     
    
