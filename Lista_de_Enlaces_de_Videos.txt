@@ -3255,7 +3255,7 @@ web-cancion: "https://lucksys.github.io/canciones/adagio/index?t=a&v=1"
 info:        "Composición en Ingles. Adagio de Lara Fabian."  
               
 -------------------------------------------------------------------------------------------
-198- Numerus,_Mensura_et_Pondus (Latín, Numero medida Y Peso) 
+199- Numerus,_Mensura_et_Pondus (Latín, Numero medida Y Peso) 
 -------------------------------------------------------------
 
 url-imagen:  "https://lucksys.github.io/canciones/numerus_mensura_et_ pondus/portada.jpg"
