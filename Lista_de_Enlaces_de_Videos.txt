@@ -3276,8 +3276,8 @@ info:        "Composición en Español neutro.La composición presenta el númer
               razón."  
               
 -------------------------------------------------------------------------------------------
-200    La via del Cuore (Italiano , Nell'Esichia)  
--------------------------------------------------
+200- La via del Cuore (Italiano , Nell'Esichia)  
+-----------------------------------------------
 
 url-imagen:  "https://lucksys.github.io/canciones/La_via_del_cuore/portada.jpg"
 url-video:   "https://drive.google.com/file/d/1KyWgKLyzlPk8MQddi06WqLr-7lvXTMCi/view"
