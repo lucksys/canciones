@@ -3294,4 +3294,4 @@ info:        "Composición en Iyaliano Florentino.La composoción enseña que el
               ella es su propia transformación interior."  
               
 -------------------------------------------------------------------------------------------
-      
+           
