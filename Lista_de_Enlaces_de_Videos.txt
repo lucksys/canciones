@@ -3293,4 +3293,5 @@ info:        "Composición en Iyaliano Florentino.La composoción enseña que el
               que la Unidad primordial siempre estuvo dentro de sí, y que el puente hacia 
               ella es su propia transformación interior."  
               
-------------------------------------------------------------------------------------------       
+------------------------------------------------------------------------------------------ 
+           
