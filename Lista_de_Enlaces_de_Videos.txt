@@ -3301,7 +3301,7 @@ url-imagen:  "https://lucksys.github.io/canciones/traicion_al_silencio/portada.j
 url-video:   "https://drive.google.com/file/d/1HEE0HnGCSXGCr9PmP23aMZvOKhHYBW5h/view"
 url-cancion: "https://drive.google.com/file/d/180b11SDPQ6XdNanZMSpFa5JLsruTgdB4/view"
 web-video:   "https://lucksys.github.io/canciones/traicion_al_silencio/index?t=p&v=1"
-web-cancion: "https://lucksys.github.io/canciones/traicion_al_silencioe/index?t=a&v=1"
+web-cancion: "https://lucksys.github.io/canciones/traicion_al_silencio/index?t=a&v=1"
 info:        "Composición en español neutro.La canción denuncia la falsa serenidad 
               que oculta la manipulación, el favoritismo y las relaciones de 
               sometimiento. Afirma que el verdadero silencio interior es hesiquía, 
