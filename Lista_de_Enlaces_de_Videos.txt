@@ -3276,7 +3276,7 @@ info:        "Composición en Español neutro.La composición presenta el númer
               razón."  
               
 -------------------------------------------------------------------------------------------
-200- La via del Cuore (Italiano , Nell'Esichia)  
+200- La_via_del_Cuore_(Italiano , Nell'Esichia)  
 -----------------------------------------------
 
 url-imagen:  "https://lucksys.github.io/canciones/La_via_del_cuore/portada.jpg"
@@ -3284,7 +3284,7 @@ url-video:   "https://drive.google.com/file/d/1KyWgKLyzlPk8MQddi06WqLr-7lvXTMCi/
 url-cancion: "https://drive.google.com/file/d/1vKWX0rSy9Tj8FLwhOjXD3zzv6VOWVUiQ/view"
 web-video:   "https://lucksys.github.io/canciones/La_via_del_cuore/index?t=p&v=1"
 web-cancion: "https://lucksys.github.io/canciones/La_via_del_cuore/index?t=a&v=1"
-info:        "Composición en Iyaliano Florentino.La composoción enseña que el conocimiento 
+info:        "Composición en Italiano Florentino.La composoción enseña que el conocimiento 
               escrito solo adquiere verdadero sentido cuando se transforma en experiencia 
               interior. En la hesiquía, el velo cae y la llama espiritual despierta, 
               uniendo la oración interior con el cuerpo glorificado. 
@@ -3292,6 +3292,24 @@ info:        "Composición en Iyaliano Florentino.La composoción enseña que el
               despertar reside en el propio corazón. Finalmente, el ser humano descubre 
               que la Unidad primordial siempre estuvo dentro de sí, y que el puente hacia 
               ella es su propia transformación interior."  
+              
+-------------------------------------------------------------------------------------------
+201- Traicion_al_Silencio
+-------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/traicion_al_silencio/portada.jpg"
+url-video:   "https://drive.google.com/file/d/1HEE0HnGCSXGCr9PmP23aMZvOKhHYBW5h/view"
+url-cancion: "https://drive.google.com/file/d/180b11SDPQ6XdNanZMSpFa5JLsruTgdB4/view"
+web-video:   "https://lucksys.github.io/canciones/traicion_al_silencio/index?t=p&v=1"
+web-cancion: "https://lucksys.github.io/canciones/traicion_al_silencioe/index?t=a&v=1"
+info:        "Composición en español neutro.La canción denuncia la falsa serenidad 
+              que oculta la manipulación, el favoritismo y las relaciones de 
+              sometimiento. Afirma que el verdadero silencio interior es hesiquía, 
+              un espacio de libertad, igualdad y comunión con el Uno. La vía cardíaca 
+              exige coherencia entre pensamiento, palabra y acción, rechazando toda 
+              servidumbre disfrazada de guía. Finalmente, propone romper las cadenas 
+              del ego y recuperar la soberanía del alma mediante la verdad y la 
+              transformación interior."  
               
 -------------------------------------------------------------------------------------------
            
