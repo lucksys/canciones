@@ -3318,8 +3318,8 @@ info:        "Composición en español neutro.La canción denuncia la falsa sere
 url-imagen:  "https://lucksys.github.io/canciones/el_discipulado_del_amor/portada.jpg"
 url-video:   "https://drive.google.com/file/d/1WCvlTxZgMTChj91OzvPQsmOKs3Gcu4jQ/view"
 url-cancion: "https://drive.google.com/file/d/18J_Udlu5Np-Gw16GL8OkrMp6W9muwzaa/view"
-web-video:   "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=p&v=1"
-web-cancion: "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=a&v=1"
+web-video:   "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=p&v=4"
+web-cancion: "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=a&v=4"
 info:        "Composición en INgles Americano.Juan 13:34-35
               Un mandamiento nuevo os doy: Que os améis unos a otros; como yo os he amado, 
               que también os améis unos a otros. En esto conocerán todos que sois mis 
