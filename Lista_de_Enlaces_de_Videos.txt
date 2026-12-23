@@ -3320,7 +3320,7 @@ url-video:   "https://drive.google.com/file/d/1WCvlTxZgMTChj91OzvPQsmOKs3Gcu4jQ/
 url-cancion: "https://drive.google.com/file/d/18J_Udlu5Np-Gw16GL8OkrMp6W9muwzaa/view"
 web-video:   "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=p&v=4"
 web-cancion: "https://lucksys.github.io/canciones/el_discipulado_del_amor/index?t=a&v=4"
-info:        "Composición en INgles Americano.Juan 13:34-35
+info:        "Composición en Ingles Americano.Juan 13:34-35
               Un mandamiento nuevo os doy: Que os améis unos a otros; como yo os he amado, 
               que también os améis unos a otros. En esto conocerán todos que sois mis 
               discípulos, si tuviereis amor los unos con los otros.
@@ -3330,4 +3330,21 @@ info:        "Composición en INgles Americano.Juan 13:34-35
               Amar al prójimo es el camino hacia la unidad y el amor divino."  
               
 -------------------------------------------------------------------------------------------
-            
+203- La_Primer_Navidad_(ingles_The_First_Noel)
+----------------------------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/la_primer_navidad/portada.jpg"
+url-video:   "https://drive.google.com/file/d/1j8sXn5JxSsloGzl-jzj7wC1S3VvVEAvp/view"
+url-cancion: "https://drive.google.com/file/d/1j8eb1ifODVymq7VZmdXFZdRDxQOw6gno/view"
+web-video:   "https://lucksys.github.io/canciones/la_primer_navidad/index?t=p&v=4"
+web-cancion: "https://lucksys.github.io/canciones/la_primer_navidad/index?t=a&v=4"
+info:        "Composición en Ingles Americano.En la quietud de la noche, un ángel 
+              anuncia el nacimiento del Salvador.
+              Una estrella celestial ilumina la tierra y guía el camino hacia Belén.
+              Tres sabios siguen su resplandor en busca del Rey prometido.
+              Ante el Niño, se inclinan y ofrecen oro, mirra e incienso.
+              La humanidad se une en un himno de gratitud y alabanza divina.
+              Resuena el eterno Noel: ha nacido el Rey de Israel."  
+              
+-------------------------------------------------------------------------------------------
+       
