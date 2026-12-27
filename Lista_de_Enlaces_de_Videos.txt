@@ -3347,4 +3347,22 @@ info:        "Composición en Ingles Americano.En la quietud de la noche, un án
               Resuena el eterno Noel: ha nacido el Rey de Israel."  
               
 -------------------------------------------------------------------------------------------
+204- La_Soglia_di_Sophia_(Italiano_El_Umbral_de_Sofía)
+------------------------------------------------------
+
+url-imagen:  "https://lucksys.github.io/canciones/el_umbral_de_sofia/portada.jpg"
+url-video:   "https://drive.google.com/file/d/10RbZVzIthTMjC8uGiQ8MNV9WoSS-F0Oz/view"
+url-cancion: "https://drive.google.com/file/d/1s6QdFIBJ4cwn7GUz6ZGN8RInYBNl8Av6/view"
+web-video:   "https://lucksys.github.io/canciones/el_umbral_de_sofia/index?t=p&v=5"
+web-cancion: "https://lucksys.github.io/canciones/el_umbral_de_sofia/index?t=a&v=5"
+info:        "Composición en Italiano Florentino.​Esta composicion narra el rito Egipto 
+              como axis mundi y memoria simbólica .
+​              Las dos cuarentenas y la alquimia interna (solve et coagula / cuerpo como 
+              athanor).
+​              La Arcana Arcanorum y la arquitectura del Régimen de Nápoles / linaje 
+              egipcio.
+​              Donde en el quiebre el autoconocimiento y la reintegración nos elevan 
+              hacia Sophia (Magnum Opus)."  
+
+-------------------------------------------------------------------------------------------
        
