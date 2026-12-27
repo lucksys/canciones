@@ -3355,14 +3355,14 @@ url-video:   "https://drive.google.com/file/d/10RbZVzIthTMjC8uGiQ8MNV9WoSS-F0Oz/
 url-cancion: "https://drive.google.com/file/d/1s6QdFIBJ4cwn7GUz6ZGN8RInYBNl8Av6/view"
 web-video:   "https://lucksys.github.io/canciones/el_umbral_de_sofia/index?t=p&v=5"
 web-cancion: "https://lucksys.github.io/canciones/el_umbral_de_sofia/index?t=a&v=5"
-info:        "Composición en Italiano Florentino.​Esta composicion narra el rito Egipto 
-              como axis mundi y memoria simbólica .
-​              Las dos cuarentenas y la alquimia interna (solve et coagula / cuerpo como 
-              athanor).
-​              La Arcana Arcanorum y la arquitectura del Régimen de Nápoles / linaje 
-              egipcio.
-​              Donde en el quiebre el autoconocimiento y la reintegración nos elevan 
-              hacia Sophia (Magnum Opus)."  
+info:        "Composición en Italiano Florentino.La composición evoca el Egipto 
+              iniciático como *Axis Mundi* y memoria de una tradición ancestral.  
+              Aborda las cuarentenas y la alquimia interior, donde el cuerpo se 
+              convierte en *Athanor*: *Solve et Coagula*.  
+              La *Arcana Arcanorum* y Nápoles remiten al legado hermético del Régimen 
+              de Nápoles.  
+              La caída de la máscara y la reintegración del ser conducen hacia Sophia, 
+              como expresión del *Magnum Opus*."  
 
 -------------------------------------------------------------------------------------------
        
