@@ -3348,7 +3348,7 @@ info:        "Composición en Ingles Americano.En la quietud de la noche, un án
               
 -------------------------------------------------------------------------------------------
 204- La_Soglia_di_Sophia_(Italiano_El_Umbral_de_Sofía)
-------------------------------------------------------
+-------------------------+----------------------------
 
 url-imagen:  "https://lucksys.github.io/canciones/el_umbral_de_sofia/portada.jpg"
 url-video:   "https://drive.google.com/file/d/10RbZVzIthTMjC8uGiQ8MNV9WoSS-F0Oz/view"
