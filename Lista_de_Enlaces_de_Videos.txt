@@ -478,8 +478,8 @@ info:        "Compósición en idioma: español neutro.Nacemos entre certezas im
 url-imagen:  "https://lucksys.github.io/canciones/el_umbral_de_la_trascendencia/portada2.jpg"
 url-video:   "https://drive.google.com/file/d/1j_SEZlXjAmaUBZS7fZzRedC1SzhAlx6w/view"
 url-cancion: "https://drive.google.com/file/d/11egZ4lOjZ9zqyim5CiT9uoqc0ymg7rFT/view"
-web-video:   "https://lucksys.github.io/canciones/el_umbral_de_la_trascendencia/index2?t=k&v=1"
-web-cancion: "https://lucksys.github.io/canciones/el_umbral_de_la_trascendencia/index2?t=a&v=1"
+web-video:   "https://lucksys.github.io/canciones/el_umbral_de_la_trascendencia/index2?t=k&v=2"
+web-cancion: "https://lucksys.github.io/canciones/el_umbral_de_la_trascendencia/index2?t=a&v=2"
 info:        "Compósición en idioma: español neutro.Nacemos entre certezas impuestas, pero 
               buscamos una verdad que trascienda los dogmas. 
               La libertad exige pensar, cuestionar y conservar nuestra propia voz. El encuentro 
